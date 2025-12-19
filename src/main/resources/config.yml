@@ -1,0 +1,28 @@
+# SimpleAutoBroadcast Configuration
+# Plugin desenvolvido por theuswq
+# https://github.com/theuswq/simpleautobroadcast
+
+broadcast:
+  # Ativa ou desativa o sistema de broadcast
+  enabled: true
+  
+  # Intervalo entre mensagens (em segundos)
+  # 300 segundos = 5 minutos
+  interval-seconds: 300
+  
+  # Modo de envio: SEQUENTIAL (sequencial) ou RANDOM (aleatório)
+  mode: SEQUENTIAL
+  
+  # Lista de mensagens que serão enviadas
+  # Use & para cores (ex: &a = verde, &b = azul claro, &e = amarelo)
+  # Use {player} para o nome do jogador (será substituído automaticamente)
+  messages:
+    - "&a&l════════════════════════════════"
+    - "&a&lBem-vindo ao servidor!"
+    - "&7Use &b/discord &7para entrar no nosso Discord"
+    - "&7Respeite as regras e divirta-se!"
+    - "&a&l════════════════════════════════"
+    - "&e&lDICA: &7Use &b/help &7para ver todos os comandos disponíveis"
+    - "&b&lEVENTO: &7Participe dos nossos eventos semanais!"
+    - "&c&lATENÇÃO: &7Não use hacks ou você será banido permanentemente"
+

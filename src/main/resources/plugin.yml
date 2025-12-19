@@ -1,0 +1,20 @@
+name: SimpleAutoBroadcast
+version: ${project.version}
+main: me.theuswq.simpleautobroadcast.SimpleAutoBroadcastPlugin
+api-version: 1.20
+author: theuswq
+description: Plugin simples e profissional para enviar mensagens automáticas no chat
+website: https://github.com/theuswq/simpleautobroadcast
+
+commands:
+  autobroadcast:
+    description: Comando principal do plugin
+    aliases: [ab, broadcast]
+    permission: simpleautobroadcast.admin
+    usage: /<command> reload
+
+permissions:
+  simpleautobroadcast.admin:
+    description: Permissão para usar comandos administrativos
+    default: op
+
